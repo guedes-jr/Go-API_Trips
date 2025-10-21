@@ -1,0 +1,77 @@
+# Binários / builds
+/bin/
+/build/
+/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go
+*.test
+*.out
+vendor/
+coverage.out
+GOMODCACHE/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+*.env
+internal/pgstore/migrations/tern.conf
+
+# Docker
+docker-compose.override.yml
+*.log
+
+# Temp / editor swaps
+*.swp
+*~
+*.bak
+```// filepath: /home/junior/Estudos/Go-Api_Trips/.gitignore
+# Binários / builds
+/bin/
+/build/
+/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go
+*.test
+*.out
+vendor/
+coverage.out
+GOMODCACHE/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+*.env
+internal/pgstore/migrations/tern.conf
+
+# Docker
+docker-compose.override.yml
+*.log
+
+# Temp / editor swaps
+*.swp
+*~
+*.bak
